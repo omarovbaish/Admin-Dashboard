@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin DashBoard</title>
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <div class="site-layout">
+    <div class="sidebar site-layout__sidebar">
+        <div class="icon-box">
+            <img src="images/view-dashboard.svg" alt="" class="icon-box__icon icon--large icon">
+            <h2><a href="#" class="icon-box__text icon-box__text--title">Dashboard</a></h2>
+        </div>
+        <nav aria-label="main">
+            <ul class="stack" role="list">
+            <li class="icon-box">
+            <img src="images/home.svg" alt="" class="icon-box__icon icon">
+            <a href="#" class="icon-box__text">Home</a>
+            </li>
+            <li class="icon-box">
+                <img src="images/card-account-details-outline.svg" alt="" class="icon-box__icon icon">
+                <a href="#" class="icon-box__text">Profile</a>
+            </li>
+            <li class="icon-box">
+                <img src="images/message-outline.svg" alt="" class="icon-box__icon icon">
+                <a href="#" class="icon-box__text">Messages</a>
+            </li>
+            <li class="icon-box">
+                <img src="images/clock-alert-outline.svg" alt="" class="icon-box__icon icon">
+                <a href="#" class="icon-box__text">History</a>
+            </li>
+            <li class="icon-box">
+                <img src="images/file-document-alert-outline.svg" alt="" class="icon-box__icon icon">
+                <a href="#" class="icon-box__text">Tasks</a>
+            </li>
+            <li class="icon-box">
+                <img src="images/account-group-outline.svg" alt="" class="icon-box__icon icon">
+                <a href="#" class="icon-box__text">Communities</a>
+            </li>
+            </ul>
+        </nav>
+        <nav aria-label="settings and help">
+            <ul class="stack" role="list">
+                <li class="icon-box">
+                <img src="images/cog.svg" alt="" class="icon-box__icon icon">
+                <a href="#" class="icon-box__text">Settings</a>
+                </li>
+                <li class="icon-box">
+                <img src="images/help-box-outline.svg" alt="" class="icon-box__icon icon">
+                <a href="#" class="icon-box__text">Support</a>
+                </li>
+                <li class="icon-box">
+                <img src="images/shield-check-outline.svg" alt="" class="icon-box__icon icon">
+                <a href="#" class="icon-box__text">Privacy</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <header class="header">
+        <div class="header__column">
+            <div class="search-bar">
+                <img src="images/magnify.svg" alt="Search loop icon" class="search-bar__icon icon">
+                <input class="search-bar__input" type="text">
+            </div>
+            <div class="icon-box">
+                 <img class="icon" src="images/bell-ring.svg" alt="bell ring">
+                 <img class="icon--user icon icon--big" src="images/account.svg" alt="User profile picture">
+                 <a href="#" class="icon-box__text icon-box__text--showy">Morgan Oakley</a>   
+            </div>
+        </div>
+        <div class="header__column">
+            <div class="icon-box">
+            <img src="images/account.svg" alt="User profile picture" class="icon-box__icon icon--large icon--user icon">
+            <hgroup class="heading-group">
+                <p class="heading-group__eyebrow">Hi there,</p>
+                <h1 class="heading-group__main-text">Morgan Oakley(@morgan)</h1>
+            </hgroup>
+            </div>
+            <ul class="list" role="list">
+                <li><button class="button">New</button></li>
+                <li><button class="button">Upload</button></li>
+                <li><button class="button">Share</button></li>
+            </ul>
+        </div>
+    </header>
+    <main class="main">
+        <div class="main__card-section">
+            <h3 class="title">Your Projects</h3>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="article">
+                    <div class="article__title">Super cool project</div>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam</p>
+                    </div>
+                    <ul class="list card__icons" role="list">
+                        <li><a href="#"><img class="icon" src="images/star-check-outline.svg" alt="Make favorite"></a></li>
+                        <li><a href="#"><img class="icon" src="images/eye-check.svg" alt="Put in watched"></a></li>
+                        <li><a href="#"><img class="icon" src="images/share-variant-outline.svg" alt="Share it"></a></li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <div class="article">
+                    <div class="article__title">Super cool project</div>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam</p>
+                    </div>
+                    <ul class="list card__icons" role="list">
+                        <li><a href="#"><img class="icon" src="images/star-check-outline.svg" alt="Make favorite"></a></li>
+                        <li><a href="#"><img class="icon" src="images/eye-check.svg" alt="Put in watched"></a></li>
+                        <li><a href="#"><img class="icon" src="images/share-variant-outline.svg" alt="Share it"></a></li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <div class="article">
+                    <div class="article__title">Super cool project</div>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam</p>
+                    </div>
+                    <ul class="list card__icons" role="list">
+                        <li><a href="#"><img class="icon" src="images/star-check-outline.svg" alt="Make favorite"></a></li>
+                        <li><a href="#"><img class="icon" src="images/eye-check.svg" alt="Put in watched"></a></li>
+                        <li><a href="#"><img class="icon" src="images/share-variant-outline.svg" alt="Share it"></a></li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <div class="article">
+                    <div class="article__title">Super cool project</div>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam</p>
+                    </div>
+                    <ul class="list card__icons" role="list">
+                        <li><a href="#"><img class="icon" src="images/star-check-outline.svg" alt="Make favorite"></a></li>
+                        <li><a href="#"><img class="icon" src="images/eye-check.svg" alt="Put in watched"></a></li>
+                        <li><a href="#"><img class="icon" src="images/share-variant-outline.svg" alt="Share it"></a></li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <div class="article">
+                    <div class="article__title">Super cool project</div>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam</p>
+                    </div>
+                    <ul class="list card__icons" role="list">
+                        <li><a href="#"><img class="icon" src="images/star-check-outline.svg" alt="Make favorite"></a></li>
+                        <li><a href="#"><img class="icon" src="images/eye-check.svg" alt="Put in watched"></a></li>
+                        <li><a href="#"><img class="icon" src="images/share-variant-outline.svg" alt="Share it"></a></li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <div class="article">
+                    <div class="article__title">Super cool project</div>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam</p>
+                    </div>
+                    <ul class="list card__icons" role="list">
+                        <li><a href="#"><img class="icon" src="images/star-check-outline.svg" alt="Make favorite"></a></li>
+                        <li><a href="#"><img class="icon" src="images/eye-check.svg" alt="Put in watched"></a></li>
+                        <li><a href="#"><img class="icon" src="images/share-variant-outline.svg" alt="Share it"></a></li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <div class="article">
+                    <div class="article__title">Super cool project</div>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam</p>
+                    </div>
+                    <ul class="list card__icons" role="list">
+                        <li><a href="#"><img class="icon" src="images/star-check-outline.svg" alt="Make favorite"></a></li>
+                        <li><a href="#"><img class="icon" src="images/eye-check.svg" alt="Put in watched"></a></li>
+                        <li><a href="#"><img class="icon" src="images/share-variant-outline.svg" alt="Share it"></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <aside aria-labelledby="Announcements">
+            <h3 class="title" id="Announcements">Announcements</h3>
+            <ul class="sidebar__cards sidebar__cards--separation" role="list">
+                <li class="article">
+                <div class="article__title">Site maintenance</div>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna</p>
+                </li>
+                <li class="article">
+                <div class="article__title">Community share day</div>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna</p>
+                </li>
+                <li class="article">
+                <div class="article__title">Updated privacy policy</div>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna</p>
+                </li>
+                </ul>
+        </aside>
+        <aside aria-labelledby="Trendings">
+            <h3 class="title" id="Trendings">Trending</h3>
+            <ul class="sidebar__cards stack" role="list">
+                <li class="icon-box">
+                <img src="images/account.svg" alt="tegan profile picture" class="icon-box__icon icon icon--user">
+                <div class="icon-box__text user-info">
+                    <div class="user-info__handle">@tegan</div>
+                    <div class="user-info__bio">World peace builder</div>
+                </div>
+                </li>
+                <li class="icon-box">
+                <img src="images/account.svg" alt="morgan profile picture" class="icon-box__icon icon icon--user">
+                <div class="icon-box__text user-info">
+                    <div class="user-info__handle">@morgan</div>
+                    <div class="user-info__bio">Super cool project</div>
+                </div>
+                </li>
+                <li class="icon-box">
+                <img src="images/account.svg" alt="kendall profile picture" class="icon-box__icon icon icon--user">
+                <div class="icon-box__text user-info">
+                    <div class="user-info__handle">@kendall</div>
+                    <div class="user-info__bio">Life changing app</div>
+                </div>
+                </li>
+                <li class="icon-box">
+                <img src="images/account.svg" alt="alex profile picture" class="icon-box__icon icon icon--user">
+                <div class="icon-box__text user-info">
+                    <div class="user-info__handle">@alex</div>
+                    <div class="user-info__bio">No traffic maker</div>
+                </div>
+                </li>
+            </ul>
+        </aside>
+    </main>
+    </div>
+</body>
+</html>
